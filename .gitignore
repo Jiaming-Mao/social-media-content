@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+social-media-content.config.json
+node_modules/
+dist/
+out/
+outputs/
+generated/
+*.log
+__pycache__/
+*.py[cod]

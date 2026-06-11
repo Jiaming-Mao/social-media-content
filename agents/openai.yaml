@@ -1,0 +1,4 @@
+interface:
+  display_name: "Social Media Content"
+  short_description: "Generate social content packages."
+  default_prompt: "Turn this idea into a finalized social media post package using the configured brand profile and platform adapter."
